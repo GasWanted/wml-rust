@@ -1,0 +1,5 @@
+[workspace]
+members = [
+    "ch01_linear_regression",
+]
+resolver = "2"
